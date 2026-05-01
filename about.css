@@ -1,0 +1,327 @@
+/* ========================================================
+   ABOUT PAGE STYLES
+   ======================================================== */
+
+/* ---------- About Hero ---------- */
+.about-hero {
+    min-height: 50vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #2c1f2d 0%, #4a2e4a 40%, #3a2a3d 100%);
+    position: relative;
+    overflow: hidden;
+    padding: 140px 24px 80px;
+    text-align: center;
+}
+
+.about-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background:
+        radial-gradient(ellipse at 30% 50%, rgba(201, 168, 76, 0.1) 0%, transparent 60%),
+        radial-gradient(ellipse at 70% 50%, rgba(248, 200, 216, 0.08) 0%, transparent 60%);
+    pointer-events: none;
+}
+
+.about-hero-title {
+    font-family: var(--font-heading);
+    font-size: clamp(2.5rem, 6vw, 4rem);
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.about-hero-sub {
+    font-size: 1.1rem;
+    font-weight: 300;
+    color: rgba(255, 255, 255, 0.65);
+    letter-spacing: 1px;
+}
+
+.about-hero .section-pretitle {
+    color: var(--metallic-gold);
+}
+
+/* ---------- Brand Story ---------- */
+.about-story {
+    background: var(--off-white);
+}
+
+.story-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.story-content p {
+    font-size: 1rem;
+    font-weight: 300;
+    line-height: 1.9;
+    color: var(--dark-text);
+    margin-bottom: 20px;
+}
+
+.story-image-wrapper {
+    position: relative;
+    text-align: center;
+}
+
+.story-image {
+    border-radius: 24px;
+    max-width: 460px;
+    margin: 0 auto;
+    box-shadow: var(--shadow-card);
+}
+
+.story-glow {
+    position: absolute;
+    width: 350px;
+    height: 350px;
+    background: radial-gradient(ellipse, rgba(248, 200, 216, 0.2) 0%, transparent 70%);
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+}
+
+/* ---------- Founder ---------- */
+.about-founder {
+    background: var(--gradient-hero);
+}
+
+.founder-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.3fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.founder-img-wrapper {
+    position: relative;
+    text-align: center;
+}
+
+.founder-placeholder {
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--baby-pink), var(--lavender));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    box-shadow: var(--shadow-glow);
+}
+
+.founder-initial {
+    font-family: var(--font-heading);
+    font-size: 6rem;
+    font-weight: 700;
+    color: var(--white);
+    opacity: 0.9;
+}
+
+.founder-glow {
+    position: absolute;
+    width: 350px;
+    height: 350px;
+    background: radial-gradient(ellipse, rgba(201, 168, 76, 0.1) 0%, transparent 70%);
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+}
+
+.founder-role {
+    font-size: 0.9rem;
+    font-weight: 400;
+    color: var(--rose-gold);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+
+.founder-quote {
+    font-family: var(--font-heading);
+    font-size: 1.2rem;
+    font-style: italic;
+    color: var(--dark-text);
+    line-height: 1.8;
+    margin-bottom: 24px;
+    padding-left: 24px;
+    border-left: 3px solid var(--metallic-gold);
+}
+
+.founder-content p {
+    font-size: 1rem;
+    font-weight: 300;
+    line-height: 1.8;
+    color: var(--soft-gray);
+}
+
+/* ---------- Values / Philosophy ---------- */
+.about-values {
+    background: var(--off-white);
+}
+
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 32px;
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+.value-card {
+    padding: 40px 32px;
+    background: rgba(255, 255, 255, 0.85);
+    border: 1px solid rgba(200, 138, 138, 0.08);
+    border-radius: 20px;
+    transition: all var(--transition-smooth);
+    box-shadow: var(--shadow-soft);
+}
+
+.value-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-glow);
+    border-color: var(--baby-pink);
+}
+
+.value-number {
+    font-family: var(--font-heading);
+    font-size: 2.5rem;
+    font-weight: 700;
+    background: var(--gradient-gold);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 16px;
+    line-height: 1;
+}
+
+.value-card h3 {
+    font-family: var(--font-heading);
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: var(--dark-text);
+    margin-bottom: 12px;
+}
+
+.value-card p {
+    font-size: 0.9rem;
+    font-weight: 300;
+    color: var(--soft-gray);
+    line-height: 1.7;
+}
+
+/* ---------- Milestones ---------- */
+.about-milestones {
+    background: linear-gradient(135deg, #2c1f2d 0%, #3a2a3d 100%);
+    color: var(--white);
+}
+
+.about-milestones .section-pretitle {
+    color: var(--metallic-gold);
+}
+
+.milestones-timeline {
+    max-width: 700px;
+    margin: 0 auto;
+    position: relative;
+    padding-left: 40px;
+}
+
+.milestones-timeline::before {
+    content: '';
+    position: absolute;
+    left: 16px;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: linear-gradient(to bottom, var(--metallic-gold), rgba(201, 168, 76, 0.2));
+}
+
+.milestone {
+    display: flex;
+    gap: 24px;
+    align-items: flex-start;
+    margin-bottom: 48px;
+    position: relative;
+}
+
+.milestone::before {
+    content: '';
+    position: absolute;
+    left: -28px;
+    top: 8px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--metallic-gold);
+    border: 3px solid #2c1f2d;
+    box-shadow: 0 0 12px rgba(201, 168, 76, 0.4);
+}
+
+.milestone-year {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--metallic-gold);
+    min-width: 70px;
+    flex-shrink: 0;
+}
+
+.milestone-content h3 {
+    font-family: var(--font-heading);
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: var(--white);
+}
+
+.milestone-content p {
+    font-size: 0.9rem;
+    font-weight: 300;
+    color: rgba(255, 255, 255, 0.6);
+    line-height: 1.6;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 1024px) {
+
+    .story-grid,
+    .founder-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .founder-grid {
+        text-align: center;
+    }
+
+    .founder-quote {
+        text-align: left;
+    }
+}
+
+@media (max-width: 768px) {
+    .values-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-hero {
+        min-height: 40vh;
+    }
+}
+
+@media (max-width: 480px) {
+    .founder-placeholder {
+        width: 200px;
+        height: 200px;
+    }
+
+    .founder-initial {
+        font-size: 4rem;
+    }
+}

@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Velvet Rouge Lipstick — Glam Beauty</title>
+    <meta name="description"
+        content="Discover Velvet Rouge by Glam Beauty — an ultra-matte luxury lipstick with 24-hour wear. Premium ingredients, transfer-proof formula, and elegant packaging.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Outfit:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="product.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-glam">Glam</span><span class="logo-beauty">Beauty</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#collection">Collection</a></li>
+                <li><a href="product.html" class="active">Products</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="index.html#limited-edition">Limited Edition</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="nav-icon" aria-label="Search">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8" />
+                        <path d="m21 21-4.35-4.35" />
+                    </svg>
+                </button>
+                <button class="nav-icon" aria-label="Cart">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" />
+                        <line x1="3" y1="6" x2="21" y2="6" />
+                        <path d="M16 10a4 4 0 0 1-8 0" />
+                    </svg>
+                </button>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- PRODUCT DETAIL -->
+    <section class="product-detail">
+        <div class="container">
+            <div class="pd-grid">
+                <!-- Gallery -->
+                <div class="pd-gallery reveal">
+                    <div class="pd-main-img-wrapper" id="pdMainWrapper">
+                        <img src="images/lipstick.png" alt="Velvet Rouge Lipstick" class="pd-main-img" id="pdMainImg">
+                        <div class="pd-zoom-lens" id="pdZoomLens"></div>
+                    </div>
+                    <div class="pd-thumbnails">
+                        <button class="pd-thumb active" data-img="images/lipstick.png">
+                            <img src="images/lipstick.png" alt="Velvet Rouge — Front view">
+                        </button>
+                        <button class="pd-thumb" data-img="images/blush.png">
+                            <img src="images/blush.png" alt="Swatch view">
+                        </button>
+                        <button class="pd-thumb" data-img="images/highlighter.png">
+                            <img src="images/highlighter.png" alt="Packaging view">
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product Info -->
+                <div class="pd-info reveal">
+                    <p class="pd-breadcrumb">Home / Collection / <span>Velvet Rouge</span></p>
+                    <h1 class="pd-name shimmer-text">Velvet Rouge</h1>
+                    <p class="pd-tagline">The Ultimate Matte Statement</p>
+                    <div class="pd-rating">
+                        <span class="pd-stars">★★★★★</span>
+                        <span class="pd-review-count">(247 Reviews)</span>
+                    </div>
+                    <p class="pd-description">Indulge in unapologetic luxury. Velvet Rouge delivers intense,
+                        full-coverage pigment in a single stroke — a weightless matte that glides like silk and wears
+                        like armour. Infused with botanical extracts for effortless comfort.</p>
+
+                    <ul class="pd-features">
+                        <li>✦ Ultra-pigmented, true-colour payoff</li>
+                        <li>✦ 24-hour transfer-proof wear</li>
+                        <li>✦ Vegan & cruelty-free formula</li>
+                        <li>✦ Enriched with vitamin E & jojoba</li>
+                        <li>✦ Dermatologist tested</li>
+                    </ul>
+
+                    <div class="pd-shade-selector">
+                        <p class="pd-shade-label">Shade: <strong>Classic Rouge</strong></p>
+                        <div class="pd-shades">
+                            <button class="pd-shade active" style="background: #a0383c;" title="Classic Rouge"></button>
+                            <button class="pd-shade" style="background: #c75d6a;" title="Rose Velvet"></button>
+                            <button class="pd-shade" style="background: #8b2252;" title="Plum Luxe"></button>
+                            <button class="pd-shade" style="background: #d4836b;" title="Nude Glow"></button>
+                            <button class="pd-shade" style="background: #7a3244;" title="Berry Noir"></button>
+                        </div>
+                    </div>
+
+                    <div class="pd-pricing">
+                        <p class="pd-price">$48.00</p>
+                        <div class="pd-qty">
+                            <button class="pd-qty-btn" id="qtyMinus">−</button>
+                            <span class="pd-qty-value" id="qtyValue">1</span>
+                            <button class="pd-qty-btn" id="qtyPlus">+</button>
+                        </div>
+                    </div>
+
+                    <div class="pd-actions">
+                        <button class="btn btn-primary btn-lg ripple" id="addToCartBtn">Add to Cart</button>
+                        <button class="btn btn-secondary ripple">♡ Wishlist</button>
+                    </div>
+
+                    <div class="pd-bnpl">
+                        <p>Or 4 interest-free payments of <strong>$12.00</strong> with <span
+                                class="bnpl-brand">Klarna</span></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRICING STRATEGY -->
+    <section class="section pd-pricing-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <p class="section-pretitle">✦ Exclusive Value ✦</p>
+                <h2 class="section-title shimmer-text">Premium Pricing</h2>
+                <div class="gold-divider"></div>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card reveal" data-delay="0">
+                    <h3>Single</h3>
+                    <p class="pricing-price">$48</p>
+                    <p class="pricing-desc">One shade, one statement</p>
+                    <ul>
+                        <li>Full-size Velvet Rouge lipstick</li>
+                        <li>Luxury box packaging</li>
+                        <li>Free shipping over $50</li>
+                    </ul>
+                    <a href="#" class="btn btn-secondary ripple">Select</a>
+                </div>
+                <div class="pricing-card featured reveal" data-delay="100">
+                    <div class="pricing-badge">Best Value</div>
+                    <h3>Bundle Duo</h3>
+                    <p class="pricing-price">$85 <span class="pricing-original">$96</span></p>
+                    <p class="pricing-desc">Two shades, twice the confidence</p>
+                    <ul>
+                        <li>2 full-size Velvet Rouge lipsticks</li>
+                        <li>Gift-ready packaging</li>
+                        <li>Free shipping included</li>
+                        <li>Save $11</li>
+                    </ul>
+                    <a href="#" class="btn btn-primary ripple">Select</a>
+                </div>
+                <div class="pricing-card reveal" data-delay="200">
+                    <div class="pricing-badge le-pricing-badge">Limited Edition</div>
+                    <h3>Collector's Set</h3>
+                    <p class="pricing-price">$168 <span class="pricing-original">$240</span></p>
+                    <p class="pricing-desc">All 5 shades, the full experience</p>
+                    <ul>
+                        <li>All 5 Velvet Rouge shades</li>
+                        <li>Embossed collector's box</li>
+                        <li>Silk lipstick pouch</li>
+                        <li>Free expedited shipping</li>
+                        <li>Save $72</li>
+                    </ul>
+                    <a href="#" class="btn btn-primary ripple">Select</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PACKAGING -->
+    <section class="section pd-packaging">
+        <div class="container">
+            <div class="pkg-grid">
+                <div class="pkg-content reveal">
+                    <p class="section-pretitle">✦ The Unboxing ✦</p>
+                    <h2 class="section-title shimmer-text">Luxury Packaging</h2>
+                    <p class="pkg-description">Every Glam Beauty product arrives as an experience. From the magnetic
+                        closure to the silk-wrapped interior, each detail is designed to make you feel extraordinary
+                        before you even apply.</p>
+                    <ul class="pkg-features">
+                        <li>
+                            <span class="pkg-icon">◆</span>
+                            <div>
+                                <strong>Matte Blush Pink Box</strong>
+                                <p>Soft-touch finish with a velvet texture, crafted for elegance</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="pkg-icon">◆</span>
+                            <div>
+                                <strong>Gold Embossed Logo</strong>
+                                <p>Hot-stamped 24K gold foil logo — a mark of authentic luxury</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="pkg-icon">◆</span>
+                            <div>
+                                <strong>Magnetic Closure</strong>
+                                <p>Precision-engineered magnetic snap for a satisfying reveal</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="pkg-icon">◆</span>
+                            <div>
+                                <strong>Silk Protective Wrap</strong>
+                                <p>Each product nestled in champagne silk for the ultimate presentation</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="pkg-visual reveal">
+                    <div class="pkg-image-wrapper">
+                        <img src="images/lipstick.png" alt="Glam Beauty luxury packaging" class="pkg-image">
+                        <div class="pkg-glow"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PREMIUM FEATURES -->
+    <section class="section pd-premium">
+        <div class="container">
+            <div class="section-header reveal">
+                <p class="section-pretitle">✦ Performance Meets Luxury ✦</p>
+                <h2 class="section-title shimmer-text">Extra Premium Features</h2>
+                <div class="gold-divider"></div>
+            </div>
+            <div class="premium-grid">
+                <div class="premium-card reveal" data-delay="0">
+                    <div class="premium-icon-ring"><span>24H</span></div>
+                    <h3>24-Hour Wear</h3>
+                    <p>From morning to midnight, flawless colour that never quits.</p>
+                </div>
+                <div class="premium-card reveal" data-delay="100">
+                    <div class="premium-icon-ring"><span>TP</span></div>
+                    <h3>Transfer-Proof</h3>
+                    <p>Kiss-proof, glass-proof, life-proof. Your lips, your rules.</p>
+                </div>
+                <div class="premium-card reveal" data-delay="200">
+                    <div class="premium-icon-ring"><span>SR</span></div>
+                    <h3>Sweat-Resistant</h3>
+                    <p>Engineered to perform under heat, humidity, and movement.</p>
+                </div>
+                <div class="premium-card reveal" data-delay="300">
+                    <div class="premium-icon-ring"><span>UB</span></div>
+                    <h3>Ultra-Blendable</h3>
+                    <p>Silky formula that melts into skin for a seamless matte finish.</p>
+                </div>
+                <div class="premium-card reveal" data-delay="400">
+                    <div class="premium-icon-ring"><span>VG</span></div>
+                    <h3>100% Vegan</h3>
+                    <p>Plant-powered ingredients. Zero animal products. Pure conscience.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="nav-logo footer-logo">
+                        <span class="logo-glam">Glam</span><span class="logo-beauty">Beauty</span>
+                    </a>
+                    <p class="footer-tagline">Luxury beauty for confident women.</p>
+                    <div class="footer-socials">
+                        <a href="#" aria-label="Instagram" class="social-link"><svg width="20" height="20"
+                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                            </svg></a>
+                        <a href="#" aria-label="TikTok" class="social-link"><svg width="20" height="20"
+                                viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 00-.79-.05A6.34 6.34 0 003.15 15.2a6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.34-6.34V9.19a8.22 8.22 0 004.76 1.52V7.26a4.85 4.85 0 01-1-.57z" />
+                            </svg></a>
+                        <a href="#" aria-label="Pinterest" class="social-link"><svg width="20" height="20"
+                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path
+                                    d="M12 2C6.48 2 2 6.48 2 12c0 4.24 2.65 7.86 6.39 9.29-.09-.78-.17-1.97.03-2.82.19-.77 1.2-5.08 1.2-5.08s-.31-.61-.31-1.51c0-1.42.82-2.48 1.84-2.48.87 0 1.29.65 1.29 1.43 0 .87-.56 2.18-.84 3.39-.24 1.01.5 1.83 1.49 1.83 1.79 0 3.17-1.89 3.17-4.61 0-2.41-1.73-4.1-4.21-4.1-2.87 0-4.55 2.15-4.55 4.37 0 .87.33 1.79.75 2.3a.3.3 0 01.07.29c-.08.31-.25 1.01-.28 1.15-.05.19-.15.23-.35.14-1.31-.61-2.13-2.53-2.13-4.07 0-3.31 2.41-6.36 6.94-6.36 3.64 0 6.47 2.6 6.47 6.07 0 3.62-2.28 6.53-5.45 6.53-1.06 0-2.07-.55-2.41-1.21l-.66 2.5c-.24.91-.88 2.05-1.31 2.75A10 10 0 0022 12c0-5.52-4.48-10-10-10z" />
+                            </svg></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Shop</h4>
+                    <ul>
+                        <li><a href="product.html">Lipsticks</a></li>
+                        <li><a href="product.html">Foundation</a></li>
+                        <li><a href="product.html">Blush & Highlighter</a></li>
+                        <li><a href="product.html">Mascara</a></li>
+                        <li><a href="index.html#collection">All Products</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press</a></li>
+                        <li><a href="#">Sustainability</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Shipping</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Glam Beauty. All rights reserved.</p>
+                <div class="footer-links"><a href="#">Privacy Policy</a><a href="#">Terms of Service</a></div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="product.js"></script>
+
+    <!-- Chatbase Chatbot -->
+    <script>
+        window.embeddedChatbotConfig = {
+            chatbotId: "cGXeDJtz1HPxmxSkOHLhd",
+            domain: "www.chatbase.co"
+        }
+    </script>
+    <script src="https://www.chatbase.co/embed.min.js" chatbotId="cGXeDJtz1HPxmxSkOHLhd" domain="www.chatbase.co" defer>
+    </script>
+</body>
+
+</html>
